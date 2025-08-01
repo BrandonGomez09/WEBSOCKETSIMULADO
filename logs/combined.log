@@ -1,0 +1,188 @@
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-08-01T05:08:37.675Z"}
+{"level":"warn","message":"Simulating high load attack","timestamp":"2025-08-01T05:10:47.799Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-08-01T05:11:43.208Z"}
+{"data":{"humidity":57,"temperature":27},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:12:31.574Z"}
+{"level":"warn","message":"Simulating high load attack","timestamp":"2025-08-01T05:12:33.243Z"}
+{"data":{"humidity":72,"temperature":23},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:12:37.003Z"}
+{"data":{"humidity":42,"temperature":29},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:12:38.506Z"}
+{"data":{"humidity":53,"temperature":24},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:12:39.953Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/ultrasonic/latest","timestamp":"2025-08-01T05:12:47.784Z"}
+{"level":"info","message":"Repair completed","repairTime":0,"timestamp":"2025-08-01T05:12:47.784Z"}
+{"data":{"distance":92,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:12:51.383Z"}
+{"data":{"distance":67,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:12:55.273Z"}
+{"data":{"distance":199,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:12:56.799Z"}
+{"data":{"distance":171,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:13:03.224Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/ultrasonic/latest","timestamp":"2025-08-01T05:13:37.987Z"}
+{"level":"info","message":"Repair completed","repairTime":0,"timestamp":"2025-08-01T05:13:37.987Z"}
+{"data":{"distance":64,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:13:38.743Z"}
+{"data":{"distance":53,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:13:39.626Z"}
+{"data":{"distance":134,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:13:40.217Z"}
+{"data":{"distance":62,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:13:40.988Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/ultrasonic/latest","timestamp":"2025-08-01T05:13:41.773Z"}
+{"level":"info","message":"Repair completed","repairTime":0,"timestamp":"2025-08-01T05:13:41.773Z"}
+{"data":{"distance":98,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:13:42.421Z"}
+{"level":"warn","message":"Simulating high load attack","timestamp":"2025-08-01T05:15:23.346Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-08-01T05:15:41.266Z"}
+{"data":{"distance":93,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:15:54.069Z"}
+{"data":{"distance":171,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:15:56.308Z"}
+{"data":{"distance":167,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:02.629Z"}
+{"data":{"distance":65,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:03.106Z"}
+{"data":{"distance":182,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:03.884Z"}
+{"data":{"distance":179,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:04.503Z"}
+{"data":{"distance":78,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:05.193Z"}
+{"data":{"distance":98,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:05.827Z"}
+{"data":{"distance":117,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:06.468Z"}
+{"data":{"distance":152,"motionDetected":true},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:07.114Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/ultrasonic/latest","timestamp":"2025-08-01T05:16:07.782Z"}
+{"level":"info","message":"Repair completed","repairTime":1,"timestamp":"2025-08-01T05:16:07.783Z"}
+{"data":{"distance":132,"motionDetected":false},"level":"info","message":"Ultrasonic data retrieved","timestamp":"2025-08-01T05:16:08.338Z"}
+{"level":"warn","message":"Simulating high load attack","timestamp":"2025-08-01T05:16:31.287Z"}
+{"data":{"humidity":48,"temperature":21},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:17:22.686Z"}
+{"data":{"humidity":78,"temperature":21},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:17:23.945Z"}
+{"data":{"humidity":72,"temperature":27},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:17:24.595Z"}
+{"data":{"humidity":68,"temperature":21},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:17:25.202Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/latest","timestamp":"2025-08-01T05:17:25.820Z"}
+{"level":"info","message":"Repair completed","repairTime":1,"timestamp":"2025-08-01T05:17:25.821Z"}
+{"data":{"humidity":51,"temperature":21},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:17:26.446Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-08-01T05:18:34.499Z"}
+{"level":"warn","message":"Simulating high load attack","timestamp":"2025-08-01T05:19:04.520Z"}
+{"level":"warn","message":"Simulating high load attack","timestamp":"2025-08-01T05:20:34.590Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-08-01T05:21:15.710Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-08-01T05:25:09.101Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-08-01T05:25:11.952Z"}
+{"level":"info","message":"Cliente WebSocket conectado","timestamp":"2025-08-01T05:26:02.998Z"}
+{"level":"info","message":"Cliente WebSocket desconectado","timestamp":"2025-08-01T05:26:03.526Z"}
+{"level":"info","message":"Cliente WebSocket conectado","timestamp":"2025-08-01T05:26:03.538Z"}
+{"data":{"distance":67,"humidity":52,"motionDetected":true,"temperature":28},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:04.554Z"}
+{"data":{"distance":192,"humidity":68,"motionDetected":false,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:05.561Z"}
+{"data":{"distance":168,"humidity":53,"motionDetected":false,"temperature":24},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:06.565Z"}
+{"data":{"distance":51,"humidity":54,"motionDetected":false,"temperature":26},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:07.580Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:26:08.592Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:26:08.593Z"}
+{"level":"info","message":"Repair completed","repairTime":2,"timestamp":"2025-08-01T05:26:08.594Z"}
+{"data":{"distance":137,"humidity":68,"motionDetected":true,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:09.600Z"}
+{"data":{"distance":125,"humidity":42,"motionDetected":false,"temperature":24},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:10.611Z"}
+{"data":{"distance":179,"humidity":79,"motionDetected":false,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:11.613Z"}
+{"data":{"distance":77,"humidity":50,"motionDetected":false,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:12.627Z"}
+{"data":{"distance":144,"humidity":57,"motionDetected":true,"temperature":22},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:13.638Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:26:14.651Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:26:14.651Z"}
+{"level":"info","message":"Repair completed","repairTime":0,"timestamp":"2025-08-01T05:26:14.652Z"}
+{"data":{"distance":183,"humidity":72,"motionDetected":true,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:15.660Z"}
+{"data":{"distance":79,"humidity":62,"motionDetected":true,"temperature":22},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:16.660Z"}
+{"data":{"distance":107,"humidity":41,"motionDetected":true,"temperature":23},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:17.670Z"}
+{"level":"info","message":"Cliente WebSocket desconectado","timestamp":"2025-08-01T05:26:17.822Z"}
+{"level":"info","message":"Cliente WebSocket conectado","timestamp":"2025-08-01T05:26:17.839Z"}
+{"data":{"distance":102,"humidity":60,"motionDetected":true,"temperature":22},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:18.855Z"}
+{"data":{"distance":50,"humidity":57,"motionDetected":false,"temperature":26},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:19.866Z"}
+{"data":{"distance":103,"humidity":50,"motionDetected":true,"temperature":21},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:20.873Z"}
+{"data":{"distance":51,"humidity":51,"motionDetected":false,"temperature":25},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:21.873Z"}
+{"data":{"distance":152,"humidity":70,"motionDetected":true,"temperature":23},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:22.880Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:26:23.892Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:26:23.892Z"}
+{"level":"info","message":"Repair completed","repairTime":0,"timestamp":"2025-08-01T05:26:23.892Z"}
+{"data":{"distance":186,"humidity":41,"motionDetected":false,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:24.897Z"}
+{"data":{"distance":163,"humidity":44,"motionDetected":true,"temperature":22},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:25.902Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:26:26.912Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:26:26.913Z"}
+{"level":"info","message":"Repair completed","repairTime":1,"timestamp":"2025-08-01T05:26:26.913Z"}
+{"data":{"distance":104,"humidity":80,"motionDetected":true,"temperature":24},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:27.925Z"}
+{"data":{"distance":112,"humidity":64,"motionDetected":false,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:28.925Z"}
+{"data":{"distance":168,"humidity":64,"motionDetected":true,"temperature":22},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:29.925Z"}
+{"data":{"distance":184,"humidity":45,"motionDetected":true,"temperature":20},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:30.926Z"}
+{"data":{"distance":66,"humidity":67,"motionDetected":false,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:31.936Z"}
+{"data":{"distance":98,"humidity":63,"motionDetected":true,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:32.941Z"}
+{"data":{"distance":139,"humidity":42,"motionDetected":true,"temperature":20},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:33.953Z"}
+{"data":{"distance":107,"humidity":63,"motionDetected":false,"temperature":20},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:34.958Z"}
+{"data":{"distance":144,"humidity":66,"motionDetected":true,"temperature":22},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:35.961Z"}
+{"data":{"distance":134,"humidity":43,"motionDetected":true,"temperature":28},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:36.976Z"}
+{"data":{"distance":167,"humidity":80,"motionDetected":false,"temperature":23},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:37.982Z"}
+{"data":{"distance":139,"humidity":68,"motionDetected":true,"temperature":21},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:38.994Z"}
+{"data":{"distance":138,"humidity":60,"motionDetected":true,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:40.001Z"}
+{"data":{"distance":156,"humidity":62,"motionDetected":false,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:41.011Z"}
+{"data":{"distance":93,"humidity":66,"motionDetected":true,"temperature":21},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:42.012Z"}
+{"data":{"distance":66,"humidity":74,"motionDetected":false,"temperature":22},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:43.018Z"}
+{"data":{"distance":152,"humidity":52,"motionDetected":true,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:44.028Z"}
+{"level":"info","message":"Cliente WebSocket desconectado","timestamp":"2025-08-01T05:26:44.448Z"}
+{"level":"info","message":"Cliente WebSocket conectado","timestamp":"2025-08-01T05:26:44.470Z"}
+{"data":{"distance":62,"humidity":49,"motionDetected":true,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:45.472Z"}
+{"data":{"distance":198,"humidity":51,"motionDetected":false,"temperature":26},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:46.479Z"}
+{"data":{"distance":134,"humidity":54,"motionDetected":false,"temperature":23},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:47.493Z"}
+{"data":{"distance":185,"humidity":45,"motionDetected":true,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:48.503Z"}
+{"data":{"distance":66,"humidity":78,"motionDetected":true,"temperature":20},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:49.513Z"}
+{"data":{"distance":91,"humidity":68,"motionDetected":true,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:50.525Z"}
+{"data":{"distance":69,"humidity":49,"motionDetected":true,"temperature":20},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:51.535Z"}
+{"data":{"distance":113,"humidity":76,"motionDetected":true,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:52.548Z"}
+{"data":{"distance":51,"humidity":68,"motionDetected":true,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:53.555Z"}
+{"data":{"distance":108,"humidity":70,"motionDetected":false,"temperature":26},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:54.564Z"}
+{"data":{"distance":174,"humidity":49,"motionDetected":true,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:55.573Z"}
+{"data":{"distance":150,"humidity":53,"motionDetected":true,"temperature":28},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:56.584Z"}
+{"data":{"distance":66,"humidity":44,"motionDetected":true,"temperature":25},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:57.597Z"}
+{"data":{"distance":90,"humidity":75,"motionDetected":true,"temperature":28},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:58.611Z"}
+{"data":{"distance":107,"humidity":64,"motionDetected":true,"temperature":24},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:26:59.614Z"}
+{"data":{"distance":78,"humidity":71,"motionDetected":true,"temperature":23},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:00.625Z"}
+{"data":{"distance":70,"humidity":52,"motionDetected":true,"temperature":24},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:01.634Z"}
+{"data":{"distance":165,"humidity":55,"motionDetected":true,"temperature":24},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:02.647Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:27:03.647Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:27:03.647Z"}
+{"level":"info","message":"Repair completed","repairTime":1,"timestamp":"2025-08-01T05:27:03.648Z"}
+{"level":"info","message":"Cliente WebSocket desconectado","timestamp":"2025-08-01T05:27:04.344Z"}
+{"level":"info","message":"Cliente WebSocket conectado","timestamp":"2025-08-01T05:27:04.356Z"}
+{"data":{"distance":177,"humidity":71,"motionDetected":true,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:05.372Z"}
+{"data":{"distance":124,"humidity":54,"motionDetected":false,"temperature":28},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:06.386Z"}
+{"data":{"distance":60,"humidity":50,"motionDetected":true,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:07.392Z"}
+{"level":"info","message":"Cliente WebSocket desconectado","timestamp":"2025-08-01T05:27:07.891Z"}
+{"level":"info","message":"Cliente WebSocket conectado","timestamp":"2025-08-01T05:27:07.909Z"}
+{"level":"info","message":"Cliente WebSocket desconectado","timestamp":"2025-08-01T05:27:08.045Z"}
+{"level":"info","message":"Cliente WebSocket conectado","timestamp":"2025-08-01T05:27:08.081Z"}
+{"data":{"distance":128,"humidity":46,"motionDetected":false,"temperature":26},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:09.082Z"}
+{"data":{"distance":146,"humidity":50,"motionDetected":true,"temperature":23},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:10.087Z"}
+{"data":{"distance":50,"humidity":58,"motionDetected":false,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:11.098Z"}
+{"data":{"distance":187,"humidity":56,"motionDetected":false,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:12.106Z"}
+{"data":{"distance":161,"humidity":42,"motionDetected":false,"temperature":25},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:13.118Z"}
+{"data":{"distance":135,"humidity":76,"motionDetected":true,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:14.132Z"}
+{"data":{"distance":90,"humidity":53,"motionDetected":false,"temperature":23},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:15.146Z"}
+{"data":{"distance":70,"humidity":71,"motionDetected":false,"temperature":28},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:16.147Z"}
+{"data":{"distance":189,"humidity":75,"motionDetected":true,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:17.149Z"}
+{"data":{"distance":94,"humidity":43,"motionDetected":false,"temperature":28},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:18.157Z"}
+{"data":{"distance":183,"humidity":55,"motionDetected":true,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:19.162Z"}
+{"data":{"distance":90,"humidity":56,"motionDetected":false,"temperature":28},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:20.175Z"}
+{"data":{"distance":164,"humidity":48,"motionDetected":true,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:21.178Z"}
+{"data":{"distance":154,"humidity":54,"motionDetected":false,"temperature":23},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:22.179Z"}
+{"data":{"distance":176,"humidity":75,"motionDetected":true,"temperature":29},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:23.190Z"}
+{"data":{"distance":187,"humidity":52,"motionDetected":false,"temperature":27},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:24.195Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:27:25.204Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:27:25.204Z"}
+{"level":"info","message":"Repair completed","repairTime":0,"timestamp":"2025-08-01T05:27:25.204Z"}
+{"data":{"distance":189,"humidity":67,"motionDetected":false,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:26.217Z"}
+{"data":{"distance":182,"humidity":54,"motionDetected":true,"temperature":20},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:27.220Z"}
+{"data":{"distance":53,"humidity":72,"motionDetected":false,"temperature":26},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:28.230Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:27:29.236Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:27:29.236Z"}
+{"level":"info","message":"Repair completed","repairTime":0,"timestamp":"2025-08-01T05:27:29.236Z"}
+{"data":{"distance":119,"humidity":54,"motionDetected":true,"temperature":22},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:30.245Z"}
+{"data":{"distance":175,"humidity":62,"motionDetected":false,"temperature":30},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:31.246Z"}
+{"data":{"distance":69,"humidity":76,"motionDetected":false,"temperature":25},"level":"info","message":"Datos enviados al cliente WebSocket","timestamp":"2025-08-01T05:27:32.249Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-08-01T05:27:37.206Z"}
+{"data":{"humidity":65,"temperature":22},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:30:50.071Z"}
+{"data":{"humidity":62,"temperature":26},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:30:50.845Z"}
+{"data":{"humidity":40,"temperature":22},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:30:51.624Z"}
+{"data":{"humidity":63,"temperature":30},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:30:52.257Z"}
+{"data":{"humidity":41,"temperature":20},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:30:52.892Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/latest","timestamp":"2025-08-01T05:30:53.629Z"}
+{"level":"info","message":"Repair completed","repairTime":1,"timestamp":"2025-08-01T05:30:53.630Z"}
+{"data":{"humidity":55,"temperature":21},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:30:54.286Z"}
+{"data":{"humidity":60,"temperature":23},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:06.057Z"}
+{"data":{"humidity":45,"temperature":22},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:06.770Z"}
+{"level":"warn","message":"Simulating high load attack","timestamp":"2025-08-01T05:31:07.378Z"}
+{"data":{"humidity":70,"temperature":29},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:07.436Z"}
+{"data":{"humidity":70,"temperature":28},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:08.045Z"}
+{"data":{"humidity":80,"temperature":25},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:08.608Z"}
+{"data":{"humidity":54,"temperature":24},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:09.398Z"}
+{"data":{"humidity":46,"temperature":21},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:10.188Z"}
+{"data":{"humidity":76,"temperature":24},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:10.857Z"}
+{"data":{"humidity":67,"temperature":21},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:11.602Z"}
+{"data":{"humidity":51,"temperature":26},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:31:12.241Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/latest","timestamp":"2025-08-01T05:31:13.069Z"}
+{"level":"info","message":"Repair completed","repairTime":0,"timestamp":"2025-08-01T05:31:13.070Z"}
+{"data":{"humidity":78,"temperature":26},"level":"info","message":"Sensor data retrieved","timestamp":"2025-08-01T05:33:46.717Z"}

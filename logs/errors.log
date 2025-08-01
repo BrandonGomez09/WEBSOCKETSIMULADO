@@ -1,0 +1,21 @@
+{"level":"error","message":"Simulated API failure for /api/sensor/ultrasonic/latest","timestamp":"2025-08-01T05:12:47.784Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/ultrasonic/latest","timestamp":"2025-08-01T05:13:37.987Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/ultrasonic/latest","timestamp":"2025-08-01T05:13:41.773Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/ultrasonic/latest","timestamp":"2025-08-01T05:16:07.782Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/latest","timestamp":"2025-08-01T05:17:25.820Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:26:08.592Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:26:08.593Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:26:14.651Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:26:14.651Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:26:23.892Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:26:23.892Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:26:26.912Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:26:26.913Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:27:03.647Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:27:03.647Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:27:25.204Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:27:25.204Z"}
+{"level":"error","message":"Simulated WebSocket data failure","timestamp":"2025-08-01T05:27:29.236Z"}
+{"error":{},"level":"error","message":"Error enviando datos al cliente WebSocket","timestamp":"2025-08-01T05:27:29.236Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/latest","timestamp":"2025-08-01T05:30:53.629Z"}
+{"level":"error","message":"Simulated API failure for /api/sensor/latest","timestamp":"2025-08-01T05:31:13.069Z"}

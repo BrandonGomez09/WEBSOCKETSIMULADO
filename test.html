@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>WebSocket Test</h1>
+  <div id="output"></div>
+  <script>
+    const ws = new WebSocket('ws://localhost:8080');
+    ws.onmessage = (event) => {
+      document.getElementById('output').innerText += event.data + '\n';
+    };
+    ws.onerror = (error) => console.error('WebSocket error:', error);
+  </script>
+</body>
+</html>
